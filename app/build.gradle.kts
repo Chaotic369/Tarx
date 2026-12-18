@@ -2,10 +2,10 @@ import java.net.HttpURLConnection
 import java.net.URI
 
 plugins {
-    alias(libs.plugins.android.application)
-    alias(libs.plugins.kotlin.android)
-    alias(libs.plugins.kotlin.serialization)
-    alias(libs.plugins.ksp)
+    alias(libs.plugins.android.application) apply false
+    alias(libs.plugins.kotlin.android) apply false
+    alias(libs.plugins.kotlin.serialization) apply false
+    alias(libs.plugins.ksp) apply false
 }
 // sherpa-onnx (on-device speech recognition for Local live mode). The AAR (~50 MB) is downloaded once at build time.
 val sherpaVersion = "2.0.3"
