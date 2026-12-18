@@ -1,0 +1,7 @@
+*.jks
+build.log
+local.properties
+.gradle/
+build/
+app/libs/
+*.part
